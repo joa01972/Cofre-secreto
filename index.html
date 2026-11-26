@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Desafio do cofre secreto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Caixa cofre">
+        <h1>🔒 Cofre Secreto</h1>
+        <p>Descubra a senha numerica de 3 digitos!</p>
+
+        <!-- Campos para os 3 numeros do vetor -->
+        <div class="inputs">
+            <input type="number" id="num0" min="0" max="9" placeholder="0">
+            <input type="number" id="num1" min="0" max="9" placeholder="0">
+            <input type="number" id="num2" min="0" max="9" placeholder="0">
+        </div>
+        <!-- Botoes que acionam o switch/case no JS -->
+         <div class="botoes">
+            <button onclick="executarAcao('jogar')">Tentar abrir</button>
+            <button onclick="executarAcao('dica')" class="btn-dica">Ver Dica</button>
+            <button onclick="executarAcao('limpar')" class="btn-limpar">Limpar</button>
+         </div>
+         
+         <!-- Visor onde as mensagens de retorno aparecem-->
+          <div id="mensagem" class="tela-resultado">
+            Aguardando tentativa...
+          </div>
+          </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
